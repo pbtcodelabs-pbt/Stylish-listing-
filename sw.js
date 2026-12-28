@@ -1,5 +1,5 @@
 // سروس ورکر — آف لائن/آن لائن دونوں طرح ایپ چلانے کے لیے
-const CACHE_VERSION = 'SL#013';
+const CACHE_VERSION = 'SL#014';
 const CACHE_NAME = 'saman-list-cache-' + CACHE_VERSION;
 const APP_SHELL = [
   './',
